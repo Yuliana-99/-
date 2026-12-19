@@ -1,0 +1,13 @@
+# Panduan lokal pengumpulan (tidak perlu ikut ke repo tugas)
+CARA-KUMPULKAN.md
+
+# Arsip dan file sistem/editor
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anggaran | Oleona Finance Tracking</title>
+<meta name="description" content="Rencana dan kontrol pagu anggaran bulanan per kategori.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="admin">
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+<aside class="sidebar" id="sidebar" aria-label="Navigasi utama"><div class="sidebar__brand"><img class="brand-mark" src="../assets/img/logo.svg" alt="" width="38" height="38"><span class="brand-text"><span class="brand-text__name">oleona</span><span class="brand-text__sub">Finance tracking</span></span></div><nav class="sidebar__nav" aria-label="Menu admin"><a class="nav-link" href="../pages/dashboard.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg><span class="nav-link__label">Dashboard</span></a><a class="nav-link" href="../pages/data-master.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg><span class="nav-link__label">Transaksi</span></a><a class="nav-link" href="../pages/kategori.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1" fill="currentColor" stroke="none"/></svg><span class="nav-link__label">Kategori</span></a><a class="nav-link is-active" href="../pages/anggaran.html" aria-current="page"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/><path d="M16.5 14.5h.01"/></svg><span class="nav-link__label">Anggaran</span></a><a class="nav-link" href="../pages/target-finansial.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/></svg><span class="nav-link__label">Target finansial</span></a><a class="nav-link" href="../pages/laporan.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 20v-6M12 20V6M17 20v-9"/></svg><span class="nav-link__label">Laporan</span></a><a class="nav-link" href="../pages/pengaturan.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg><span class="nav-link__label">Pengaturan</span></a></nav><div class="sidebar__cta"><a class="btn btn--primary btn--block" href="../pages/form.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span>Tambah transaksi</span></a></div><div class="sidebar__user"><span class="avatar" aria-hidden="true"><img src="../assets/img/avatar.jpg" alt="Admin Oleona"></span><span class="sidebar__user-text"><span class="js-user-name">Admin Oleona</span><span class="sidebar__user-role">Pengelola keuangan</span></span><button class="icon-btn js-logout" type="button" aria-label="Keluar dari aplikasi" title="Keluar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg></button></div></aside><div class="nav-scrim" id="nav-scrim" hidden></div>
+<div class="page-wrap">
+<header class="topbar"><button class="icon-btn topbar__toggle" id="nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Buka atau tutup navigasi"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="topbar__context"><p class="topbar__eyeline">Kontrol pagu</p><p class="topbar__period" id="period-label">Memuat periode…</p></div><div class="topbar__actions"><a class="btn btn--primary topbar__add" href="../pages/form.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span>Tambah transaksi</span></a><a class="avatar avatar--link" href="../pages/pengaturan.html" aria-label="Buka pengaturan profil"><img src="../assets/img/avatar.jpg" alt="Admin Oleona"></a></div></header>
+<main class="content" id="main-content" tabindex="-1">
+
+<div class="page-head">
+  <div>
+    <h1 class="page-title">Anggaran</h1>
+    <p class="page-subtitle">Kontrol pagu bulanan per kategori agar pengeluaran tetap di bawah ambang peringatan.</p>
+  </div>
+  <button class="btn btn--primary" type="button" id="open-new-budget"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span>Buat anggaran baru</span></button>
+</div>
+
+<section class="kpi-grid kpi-grid--3" aria-label="Ringkasan anggaran">
+  <article class="card kpi-card">
+    <span class="kpi-card__label">Total pagu bulan ini</span>
+    <p class="kpi-card__value" id="total-budget-val">Rp0</p>
+    <p class="kpi-card__note" id="category-count">0 kategori</p>
+  </article>
+  <article class="card kpi-card">
+    <span class="kpi-card__label">Realisasi terpakai</span>
+    <p class="kpi-card__value kpi-card__value--cyan" id="total-spent-val">Rp0</p>
+    <div class="progress progress--thin"><span class="progress__fill" id="absorption-bar" style="width:0%"></span></div>
+    <p class="kpi-card__note">Penyerapan <strong id="absorption-rate">0%</strong></p>
+  </article>
+  <article class="card kpi-card">
+    <span class="kpi-card__label">Sisa pagu tersedia</span>
+    <p class="kpi-card__value kpi-card__value--violet" id="total-remaining-val">Rp0</p>
+    <p class="kpi-card__note" id="remaining-note">Menghitung…</p>
+  </article>
+</section>
+
+<section class="card status-banner">
+  <span class="status-banner__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+  <div>
+    <h2 class="section-title" id="status-title">Status anggaran</h2>
+    <p class="card__hint" id="status-text">Menghitung kategori yang mendekati batas pagu…</p>
+    <p class="card__hint" id="status-period-text"></p>
+  </div>
+</section>
+
+<section aria-label="Distribusi pagu per kategori">
+  <div class="section-head-row"><h2 class="section-title">Distribusi dan kuota kategori</h2>
+  <p class="card__hint" id="threshold-text">Ambang peringatan 85% dari pengaturan.</p></div>
+  <div class="card-grid card-grid--4" id="budget-cards-grid"></div>
+</section>
+
+<section class="card advisor-card">
+  <span class="status-banner__icon status-banner__icon--violet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg></span>
+  <div>
+    <h2 class="section-title">Perkiraan sisa bulan ini</h2>
+    <p class="card__hint" id="advisor-text">Perkiraan dihitung dari rata-rata pengeluaran harian pada data bulan berjalan.</p>
+  </div>
+</section>
+
+</main>
+<footer class="footer"><p>Oleona Finance Tracking · Data contoh tersimpan di browser ini (localStorage) · Pemrograman Web 2, <span class="js-year">2026</span></p></footer>
+</div>
+
+<div class="modal-backdrop" id="budget-modal" hidden>
+  <div class="modal modal--small" role="dialog" aria-modal="true" aria-labelledby="budget-modal-title">
+    <div class="modal__head">
+      <div><h2 class="modal__title" id="budget-modal-title">Ubah pagu</h2>
+      <p class="modal__text" id="budget-modal-text">Atur batas bulanan kategori ini.</p></div>
+      <button class="icon-btn" type="button" data-close-modal aria-label="Tutup"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <form id="budget-form" novalidate>
+      <input type="hidden" id="budget-id">
+      <div class="field">
+        <label for="budget-limit">Batas pagu per bulan (Rp)</label>
+        <input class="input" type="number" id="budget-limit" min="1" step="1" inputmode="numeric" aria-describedby="err-budget-limit" required>
+        <p class="field-error" id="err-budget-limit" role="alert" hidden></p>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" type="button" data-close-modal>Batal</button>
+        <button class="btn btn--primary" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Simpan pagu</span></button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="new-budget-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="new-budget-title">
+    <div class="modal__head">
+      <div><h2 class="modal__title" id="new-budget-title">Buat anggaran baru</h2>
+      <p class="modal__text">Baru akan muncul sebagai kartu pagu dan pilihan kategori transaksi.</p></div>
+      <button class="icon-btn" type="button" data-close-modal aria-label="Tutup"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <form id="new-budget-form" novalidate>
+      <div class="field">
+        <label for="nb-name">Nama anggaran <span class="required" aria-hidden="true">*</span></label>
+        <input class="input" type="text" id="nb-name" placeholder="Contoh: Hiburan akhir pekan" aria-describedby="err-nb-name" required>
+        <p class="field-error" id="err-nb-name" role="alert" hidden></p>
+      </div>
+      <div class="field">
+        <label for="nb-category">Kunci kategori transaksi</label>
+        <input class="input" type="text" id="nb-category" list="cat-list" placeholder="Contoh: Hiburan" aria-describedby="hint-nb-category">
+        <datalist id="cat-list"></datalist>
+        <p class="field-hint" id="hint-nb-category">Kosongkan untuk memakai nama anggaran sebagai kategori.</p>
+      </div>
+      <div class="field">
+        <label for="nb-limit">Batas pagu per bulan (Rp) <span class="required" aria-hidden="true">*</span></label>
+        <input class="input" type="number" id="nb-limit" placeholder="1000000" min="1" step="1" inputmode="numeric" aria-describedby="err-nb-limit" required>
+        <p class="field-error" id="err-nb-limit" role="alert" hidden></p>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" type="button" data-close-modal>Batal</button>
+        <button class="btn btn--primary" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Simpan anggaran</span></button>
+      </div>
+    </form>
+  </div>
+</div>
+<div class="modal-backdrop" id="confirm-modal" hidden><div class="modal modal--small" role="dialog" aria-modal="true" aria-labelledby="confirm-title"><div class="modal__icon modal__icon--danger" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></div><h2 class="modal__title" id="confirm-title">Konfirmasi</h2><p class="modal__text" id="confirm-message"></p><div class="modal__actions"><button class="btn btn--ghost" type="button" id="confirm-cancel">Batal</button><button class="btn btn--danger" type="button" id="confirm-ok">Hapus</button></div></div></div><div class="toast" id="toast" role="status" aria-live="polite" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span id="toast-message"></span></div>
+<script src="../assets/js/seed.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/anggaran.js"></script>
+</body>
+</html>
